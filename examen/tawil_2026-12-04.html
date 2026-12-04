@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen · Rab Yosef Tawil</title>
+<style>
+  :root { --fondo:#f6f3ec; --tarjeta:#fff; --texto:#1f2430; --suave:#5d6472; --azul:#1d3b6e; --oro:#b38b2d;
+          --bien:#1e7b45; --bienf:#e6f4ec; --mal:#b3261e; --malf:#fbe9e7; --borde:#e2ddd2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fondo); color:var(--texto); font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:20px 16px 48px; }
+  header { background:var(--azul); color:#fff; border-radius:16px; padding:22px 20px; margin-bottom:18px; }
+  header h1 { margin:0 0 6px; font-size:22px; line-height:1.25; }
+  header p { margin:0; opacity:.9; font-size:15px; }
+  .tarjeta { background:var(--tarjeta); border:1px solid var(--borde); border-radius:14px; padding:16px 16px 12px; margin-bottom:14px; }
+  .tarjeta h2 { font-size:17px; margin:0 0 4px; }
+  .tarjeta .shiur { color:var(--suave); font-size:13px; margin-bottom:10px; }
+  label.op { display:flex; gap:10px; align-items:flex-start; padding:10px 12px; border:1px solid var(--borde); border-radius:10px; margin:8px 0; cursor:pointer; }
+  label.op input { margin-top:4px; accent-color:var(--azul); width:18px; height:18px; flex:none; }
+  label.op.elegida { border-color:var(--azul); background:#eef2f9; }
+  label.op.correcta { border-color:var(--bien); background:var(--bienf); }
+  label.op.incorrecta { border-color:var(--mal); background:var(--malf); }
+  .nombre input { width:100%; font:inherit; padding:12px; border:1px solid var(--borde); border-radius:10px; }
+  .nota { margin:10px 2px 4px; padding:10px 12px; border-radius:10px; font-size:15px; }
+  .nota.bien { background:var(--bienf); color:var(--bien); }
+  .nota.mal { background:var(--malf); color:var(--mal); }
+  .nota .exp { color:var(--texto); margin-top:4px; }
+  button { width:100%; font:600 18px system-ui,sans-serif; color:#fff; background:var(--oro); border:0; border-radius:12px; padding:15px; cursor:pointer; }
+  button:disabled { opacity:.6; }
+  .aviso { color:var(--mal); font-size:15px; margin:8px 2px; min-height:1em; }
+  #resultado { display:none; text-align:center; }
+  #resultado .puntos { font-size:44px; font-weight:700; color:var(--azul); margin:4px 0; }
+  .pie { text-align:center; color:var(--suave); font-size:13px; margin-top:22px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="titulo">Examen</h1>
+    <p id="sub"></p>
+  </header>
+  <section id="resultado" class="tarjeta">
+    <div>Tu calificación</div>
+    <div class="puntos" id="puntos"></div>
+    <div id="frase"></div>
+    <p class="shiur" id="registro"></p>
+  </section>
+  <form id="examen" novalidate>
+    <div class="tarjeta nombre">
+      <h2>Nombre completo</h2>
+      <input id="nombre" autocomplete="name" placeholder="Tu nombre">
+    </div>
+    <div id="preguntas"></div>
+    <p class="aviso" id="aviso"></p>
+    <button id="enviar" type="submit">Enviar y ver mi calificación</button>
+  </form>
+  <p class="pie">Autoevaluación de los shiurim del Rab Yosef Tawil · Otzar HaTorah</p>
+</main>
+<script>
+const D = {"titulo": "Examen semanal · Rab Yosef Tawil · Shiurim #63–#68", "descripcion": "Las seudot de Shabat, lejem mishné y Melavé Malká. 10 preguntas sobre lo que dijo el Rab en las clases de la semana (29 de noviembre al 4 de diciembre). ¡Mucha hatzlajá!", "dias": "63 al 68", "clave": "tawil_2026-12-04.json#3407d402a1", "preguntas": [{"nivel": "dificil", "shiur": 63, "pregunta": "Alguien disfruta casi IGUAL la comida de leche que la de carne. Según el Rab, ¿qué conviene en las seudot de Shabat?", "opciones": ["Comer de leche, porque lo importante es que la persona disfrute", "Comer de leche en la noche y de carne en el día", "Es preferible comer de carne", "Da lo mismo: cada quien escoge lo que quiera"], "correcta": 2, "explicacion": "Es muy bueno comer carne en Shabat, porque los banquetes importantes son con carne. Al que se deleita MUCHO más con comida de leche se le permite comer de leche; pero si es casi igual, es preferible comer de carne.", "puntos": 1}, {"nivel": "dificil", "shiur": 63, "pregunta": "Alguien se quedó dormido y no hizo la seudá de la noche de Shabat. ¿Qué hace el sábado?", "opciones": ["Hace tres seudot de día: la primera, Birkat HaMazón, sale a caminar, la segunda antes de Minjá y la tercera después", "Hace solo las dos seudot del día: la de la noche ya no se repone", "Hace las dos primeras seguidas, con un solo Birkat HaMazón al final", "Hace tres seudot de día, pero la segunda y la tercera juntas después de Minjá"], "correcta": 0, "explicacion": "La hace de día y come tres seudot de día: netilat yadáyim, la primera con pan y Birkat HaMazón; espera un poco (sale a caminar) y regresa; otra vez netilat yadáyim y la segunda seudá antes de Minjá; reza Minjá y regresa a hacer la seudá shelishit.", "puntos": 1}, {"nivel": "dificil", "shiur": 64, "pregunta": "¿Hasta cuándo es bueno hacer la segunda seudá (la del día de Shabat)?", "opciones": ["Antes de Minjá; si no, ya no cumple", "Antes de jatzot (mediodía); después ya no se puede", "Antes de la medianoche de la noche anterior", "Es bueno antes de jatzot, pero se puede después, sobre todo si está estudiando"], "correcta": 3, "explicacion": "La segunda seudá hay que tratar de hacerla antes de jatzot (el mediodía); si no, no importa, se puede también después. Hay Rabanim que dicen que si está estudiando, o estudiando con los niños, se puede lejatejilá después del mediodía.", "puntos": 1}, {"nivel": "dificil", "shiur": 64, "pregunta": "Según la Cabalá, ¿cuándo se hace la seudá shelishit?", "opciones": ["Por la tarde, antes de Minjá", "Después de Minjá", "Después de la puesta del sol", "Antes de jatzot (mediodía)"], "correcta": 1, "explicacion": "La seudá shelishit, según todos, va en la tarde. Al pi Kabalá hay que hacerla después de Minjá (si no, no sale yedé jová); según la halajá sí se puede antes de Minjá, pero hay que tratar de hacerla después.", "puntos": 1}, {"nivel": "dificil", "shiur": 64, "pregunta": "La Guemará dice que hay que distinguir la seudá de Shabat de la de entre semana. ¿Cómo, según el Rab?", "opciones": ["Comiendo siempre más temprano que entre semana", "Comiendo con mantel blanco y vajilla especial", "Comiéndola a una hora diferente que entre semana, antes o después", "Comiendo siempre más tarde que entre semana"], "correcta": 2, "explicacion": "Hay que hacer la comida a una hora diferente que entre semana: si entre semana comemos a la una, en Shabat se come a otra hora, antes o después. Además, con cosas muy ricas (carne) y sin ahorrar, salvo el que no puede.", "puntos": 1}, {"nivel": "dificil", "shiur": 65, "pregunta": "¿Qué dijo el Rab sobre el pescado en Shabat?", "opciones": ["Que es obligatorio en la seudá de la noche", "Que es bueno comer algo de pescado en las tres seudot (como en la historia de Yosef Mokir Shabat)", "Que es bueno comerlo solo en la seudá shelishit", "Que se come pescado en vez de carne si es más rico"], "correcta": 1, "explicacion": "Según algunos Jajamim es muy bueno comer pescado en las tres seudot de Shabat, algo de pescado; los Jajamim lo consideraban muy importante, como en la historia de Yosef Mokir Shabat. También es bueno comer comida caliente y más que entre semana.", "puntos": 1}, {"nivel": "dificil", "shiur": 66, "pregunta": "No hay dos panes completos para lejem mishné. ¿Qué es lo ÚLTIMO que se puede hacer (súper bediavad)?", "opciones": ["Decir Hamotzí sobre un solo pan completo", "Usar un pastel de mesonot como segundo pan", "Cortar un pan en dos pedazos iguales", "Juntar dos panes incompletos, así como están, sin cortarlos más"], "correcta": 3, "explicacion": "Los dos panes tienen que estar completos. Si no hay, uno completo y uno no; y de última, de última, dos panes incompletos que no se cortan más: se juntan así como están y se dice la berajá. Por eso es bueno tener panes chicos en la casa.", "puntos": 1}, {"nivel": "dificil", "shiur": 66, "pregunta": "Una mamá estaba ocupada con su bebé y dice Hamotzí sola, después de todos. ¿Qué dice el Rab?", "opciones": ["Ella también tiene que hacerlo sobre lejem mishné, igual que el hombre", "A ella le basta un pan: lejem mishné es obligación solo de los hombres", "Ella ya salió con el Hamotzí que dijo el esposo antes", "Dice Hamotzí sobre un pan y luego prueba del lejem mishné del esposo"], "correcta": 0, "explicacion": "La mitzvá de lejem mishné es en las tres seudot, para hombres y mujeres. Muchas veces la mujer estaba ocupada con el bebé y le toca decir Hamotzí sola después: está jayebet igual que el hombre de hacer la berajá sobre lejem mishné.", "puntos": 1}, {"nivel": "dificil", "shiur": 67, "pregunta": "En la seudá de la NOCHE de Shabat, según el Shulján Aruj, ¿qué pan se corta?", "opciones": ["El de arriba, igual que en Yom Tov", "El de abajo; por eso se acerca un poco hacia uno", "El de abajo, y en Yom Tov también el de abajo", "El de arriba; por eso se acerca un poco hacia uno"], "correcta": 1, "explicacion": "Se agarran los dos panes uno sobre otro. En la noche de Shabat, según el Shulján Aruj, se corta el de abajo, por eso se acerca un poquito hacia el que hace la berajá; según la Cabalá se corta el de arriba. En Yom Tov siempre se corta el de arriba.", "puntos": 1}, {"nivel": "dificil", "shiur": 68, "pregunta": "Según el Rab, ¿cómo se hace la seudá de Melavé Malká?", "opciones": ["Un kazait de pan, antes de hacer Havdalá", "Un kebeitzá de mesonot, antes de la medianoche; después ya no sirve", "Mínimo un kazait (mejor un kebeitzá), lo antes posible después de Havdalá y lejatejilá antes de la medianoche", "Un kazait de cualquier comida, a la hora que quiera de la noche"], "correcta": 2, "explicacion": "Es la cuarta seudá, para hombres y mujeres. Es bueno con pan; si está muy lleno, mesonot. Mínimo kazait y mejor kebeitzá. Lo más rápido después de Havdalá; si no le entra, más tarde, pero que no pase jatzot de la noche; si ya pasó, igual la puede hacer.", "puntos": 1}], "form": {"accion": "https://docs.google.com/forms/d/e/1FAIpQLSdU2x58Zlww_HPfBBGpp5ICnQ4QLEjDskx7Afm5dwMHwcHhuw/formResponse", "nombre": 934476157, "entradas": [133918630, 1325659068, 1213088788, 2004414183, 1534338764, 2077631466, 1173155810, 744478703, 119063184, 952392047], "opciones": [["Comer de leche, porque lo importante es que la persona disfrute", "Comer de leche en la noche y de carne en el día", "Es preferible comer de carne", "Da lo mismo: cada quien escoge lo que quiera"], ["Hace tres seudot de día: la primera, Birkat HaMazón, sale a caminar, la segunda antes de Minjá y la tercera después", "Hace solo las dos seudot del día: la de la noche ya no se repone", "Hace las dos primeras seguidas, con un solo Birkat HaMazón al final", "Hace tres seudot de día, pero la segunda y la tercera juntas después de Minjá"], ["Antes de Minjá; si no, ya no cumple", "Antes de jatzot (mediodía); después ya no se puede", "Antes de la medianoche de la noche anterior", "Es bueno antes de jatzot, pero se puede después, sobre todo si está estudiando"], ["Por la tarde, antes de Minjá", "Después de Minjá", "Después de la puesta del sol", "Antes de jatzot (mediodía)"], ["Comiendo siempre más temprano que entre semana", "Comiendo con mantel blanco y vajilla especial", "Comiéndola a una hora diferente que entre semana, antes o después", "Comiendo siempre más tarde que entre semana"], ["Que es obligatorio en la seudá de la noche", "Que es bueno comer algo de pescado en las tres seudot (como en la historia de Yosef Mokir Shabat)", "Que es bueno comerlo solo en la seudá shelishit", "Que se come pescado en vez de carne si es más rico"], ["Decir Hamotzí sobre un solo pan completo", "Usar un pastel de mesonot como segundo pan", "Cortar un pan en dos pedazos iguales", "Juntar dos panes incompletos, así como están, sin cortarlos más"], ["Ella también tiene que hacerlo sobre lejem mishné, igual que el hombre", "A ella le basta un pan: lejem mishné es obligación solo de los hombres", "Ella ya salió con el Hamotzí que dijo el esposo antes", "Dice Hamotzí sobre un pan y luego prueba del lejem mishné del esposo"], ["El de arriba, igual que en Yom Tov", "El de abajo; por eso se acerca un poco hacia uno", "El de abajo, y en Yom Tov también el de abajo", "El de arriba; por eso se acerca un poco hacia uno"], ["Un kazait de pan, antes de hacer Havdalá", "Un kebeitzá de mesonot, antes de la medianoche; después ya no sirve", "Mínimo un kazait (mejor un kebeitzá), lo antes posible después de Havdalá y lejatejilá antes de la medianoche", "Un kazait de cualquier comida, a la hora que quiera de la noche"]]}};
+const $ = id => document.getElementById(id);
+$('titulo').textContent = D.titulo || 'Examen semanal · Rab Yosef Tawil';
+$('sub').textContent = D.descripcion || ('Shiurim ' + (D.dias || ''));
+const caja = $('preguntas');
+D.preguntas.forEach((p, i) => {
+  const t = document.createElement('div');
+  t.className = 'tarjeta';
+  t.innerHTML = '<h2></h2><div class="shiur"></div>';
+  t.querySelector('h2').textContent = (i + 1) + '. ' + p.pregunta;
+  t.querySelector('.shiur').textContent = p.shiur ? 'Shiur #' + p.shiur : '';
+  p.opciones.forEach((o, j) => {
+    const l = document.createElement('label');
+    l.className = 'op';
+    l.innerHTML = '<input type="radio"><span></span>';
+    const r = l.querySelector('input');
+    r.name = 'p' + i; r.value = j;
+    r.addEventListener('change', () => t.querySelectorAll('label.op').forEach(x => x.classList.toggle('elegida', x === l)));
+    l.querySelector('span').textContent = o;
+    t.appendChild(l);
+  });
+  caja.appendChild(t);
+});
+const clave = 'examen-' + (D.clave || D.titulo);
+let ya = null;
+try { ya = JSON.parse(localStorage.getItem(clave) || 'null'); } catch (e) {}
+
+function calificar(resp, enviado) {
+  let bien = 0;
+  D.preguntas.forEach((p, i) => {
+    const t = caja.children[i];
+    const elegida = resp[i];
+    t.querySelectorAll('input').forEach(x => { x.disabled = true; x.checked = Number(x.value) === elegida; });
+    const ls = t.querySelectorAll('label.op');
+    ls.forEach(x => x.classList.remove('elegida'));
+    ls[p.correcta].classList.add('correcta');
+    const n = document.createElement('div');
+    if (elegida === p.correcta) {
+      bien++;
+      n.className = 'nota bien';
+      n.innerHTML = '<b>✅ Correcto</b>';
+    } else {
+      ls[elegida] && ls[elegida].classList.add('incorrecta');
+      n.className = 'nota mal';
+      n.innerHTML = '<b>❌ La correcta era:</b> <span></span>';
+      n.querySelector('span').textContent = p.opciones[p.correcta];
+    }
+    if (p.explicacion) {
+      const e = document.createElement('div');
+      e.className = 'exp';
+      e.textContent = '📖 ' + p.explicacion;
+      n.appendChild(e);
+    }
+    t.appendChild(n);
+  });
+  const total = D.preguntas.length;
+  $('puntos').textContent = bien + ' / ' + total;
+  $('frase').textContent = bien === total ? '¡Excelente! Todas bien 🌟' : bien >= total * 0.7 ? '¡Muy bien! Abajo ves cuáles fallaste y la respuesta correcta.' : 'Abajo ves cuáles fallaste, la respuesta correcta y la explicación.';
+  $('registro').textContent = enviado ? 'Tus respuestas quedaron registradas. Tizku lemitzvot 🙏' : '';
+  $('resultado').style.display = 'block';
+  $('nombre').disabled = true;
+  $('enviar').style.display = 'none';
+  $('aviso').textContent = '';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+if (ya && Array.isArray(ya.resp)) { $('nombre').value = ya.nombre || ''; calificar(ya.resp, true); }
+
+$('examen').addEventListener('submit', ev => {
+  ev.preventDefault();
+  const nombre = $('nombre').value.trim();
+  const resp = D.preguntas.map((p, i) => {
+    const r = document.querySelector('input[name="p' + i + '"]:checked');
+    return r ? Number(r.value) : -1;
+  });
+  if (!nombre) { $('aviso').textContent = 'Escribe tu nombre.'; $('nombre').focus(); return; }
+  const falta = resp.indexOf(-1);
+  if (falta >= 0) { $('aviso').textContent = 'Falta contestar la pregunta ' + (falta + 1) + '.'; caja.children[falta].scrollIntoView({ behavior: 'smooth' }); return; }
+  $('enviar').disabled = true;
+  if (D.form && D.form.accion) {
+    const f = new URLSearchParams();
+    if (D.form.nombre) f.append('entry.' + D.form.nombre, nombre);
+    D.preguntas.forEach((p, i) => {
+      const e = (D.form.entradas || [])[i];
+      const txt = ((D.form.opciones || [])[i] || p.opciones)[resp[i]];
+      if (e) f.append('entry.' + e, txt);
+    });
+    try { fetch(D.form.accion, { method: 'POST', mode: 'no-cors', body: f }); } catch (e) {}
+  }
+  try { localStorage.setItem(clave, JSON.stringify({ nombre, resp })); } catch (e) {}
+  calificar(resp, true);
+});
+</script>
+</body>
+</html>
