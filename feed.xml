@@ -11,99 +11,51 @@
     <itunes:image href="https://rabmeireliyahu.github.io/tawil/portada_202610172043.jpg"/>
     <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Judaism"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
+    
     <item>
-      <title>#93- Encendido de Velas (73)</title>
-      <description>#93- Encendido de Velas (73)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2393-%20Encendido%20de%20Velas%20%2873%29.mp3" length="2386381" type="audio/mpeg"/>
-      <guid isPermaLink="false">#93- Encendido de Velas (73).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 19:31:10 GMT</pubDate>
-      <itunes:duration>00:02:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#92- Encendido de Velas (72)</title>
-      <description>#92- Encendido de Velas (72)</description>
+      <title>#92- Kli shemelajtó leisur, el tercer nivel</title>
+      <description>#92- Kli shemelajtó leisur, el tercer nivel</description>
       <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2392-%20Encendido%20de%20Velas%20%2872%29.mp3" length="2642125" type="audio/mpeg"/>
       <guid isPermaLink="false">#92- Encendido de Velas (72).mp3</guid>
       <pubDate>Fri, 25 Dec 2026 19:30:10 GMT</pubDate>
       <itunes:duration>00:02:45</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    
     <item>
-      <title>#92- Encendido de Velas (72) (2)</title>
-      <description>#92- Encendido de Velas (72) (2)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2392-%20Encendido%20de%20Velas%20%2872%29%20%282%29.mp3" length="2386381" type="audio/mpeg"/>
-      <guid isPermaLink="false">#92- Encendido de Velas (72) (2).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 19:29:10 GMT</pubDate>
-      <itunes:duration>00:02:29</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#91- Encendido de Velas (71)</title>
-      <description>#91- Encendido de Velas (71)</description>
+      <title>#91- ¿El celular es muktzé majmat jesarón kis?</title>
+      <description>#91- ¿El celular es muktzé majmat jesarón kis?</description>
       <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2391-%20Encendido%20de%20Velas%20%2871%29.mp3" length="2386381" type="audio/mpeg"/>
       <guid isPermaLink="false">#91- Encendido de Velas (71).mp3</guid>
       <pubDate>Fri, 25 Dec 2026 19:28:10 GMT</pubDate>
       <itunes:duration>00:02:29</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    
+    
     <item>
-      <title>#91- Encendido de Velas (71) (2)</title>
-      <description>#91- Encendido de Velas (71) (2)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2391-%20Encendido%20de%20Velas%20%2871%29%20%282%29.mp3" length="2411725" type="audio/mpeg"/>
-      <guid isPermaLink="false">#91- Encendido de Velas (71) (2).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 19:04:19 GMT</pubDate>
-      <itunes:duration>00:02:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#90- Encendido de Velas (70)</title>
-      <description>#90- Encendido de Velas (70)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2390-%20Encendido%20de%20Velas%20%2870%29.mp3" length="2190157" type="audio/mpeg"/>
-      <guid isPermaLink="false">#90- Encendido de Velas (70).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 18:04:19 GMT</pubDate>
-      <itunes:duration>00:02:16</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#90- Encendido de Velas (70) (2)</title>
-      <description>#90- Encendido de Velas (70) (2)</description>
+      <title>#90- Muktzé majmat jesarón kis</title>
+      <description>#90- Muktzé majmat jesarón kis</description>
       <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2390-%20Encendido%20de%20Velas%20%2870%29%20%282%29.mp3" length="2411725" type="audio/mpeg"/>
       <guid isPermaLink="false">#90- Encendido de Velas (70) (2).mp3</guid>
       <pubDate>Fri, 25 Dec 2026 17:04:19 GMT</pubDate>
       <itunes:duration>00:02:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    
     <item>
-      <title>#89- Encendido de Velas (69)</title>
-      <description>#89- Encendido de Velas (69)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2389-%20Encendido%20de%20Velas%20%2869%29.mp3" length="2144077" type="audio/mpeg"/>
-      <guid isPermaLink="false">#89- Encendido de Velas (69).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 16:04:19 GMT</pubDate>
-      <itunes:duration>00:02:13</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#89- Encendido de Velas (69) (2)</title>
-      <description>#89- Encendido de Velas (69) (2)</description>
+      <title>#89- Leña, cerillos y comida prohibida en Shabat</title>
+      <description>#89- Leña, cerillos y comida prohibida en Shabat</description>
       <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2389-%20Encendido%20de%20Velas%20%2869%29%20%282%29.mp3" length="2190157" type="audio/mpeg"/>
       <guid isPermaLink="false">#89- Encendido de Velas (69) (2).mp3</guid>
       <pubDate>Fri, 25 Dec 2026 15:04:19 GMT</pubDate>
       <itunes:duration>00:02:16</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    
     <item>
-      <title>#88- Encendido de Velas (68)</title>
-      <description>#88- Encendido de Velas (68)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2388-%20Encendido%20de%20Velas%20%2868%29.mp3" length="2212045" type="audio/mpeg"/>
-      <guid isPermaLink="false">#88- Encendido de Velas (68).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 14:04:19 GMT</pubDate>
-      <itunes:duration>00:02:18</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>#88- Encendido de Velas (68) (2)</title>
-      <description>#88- Encendido de Velas (68) (2)</description>
+      <title>#88- Muktzé majmat gufó: lo que no tiene uso</title>
+      <description>#88- Muktzé majmat gufó: lo que no tiene uso</description>
       <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2388-%20Encendido%20de%20Velas%20%2868%29%20%282%29.mp3" length="2144077" type="audio/mpeg"/>
       <guid isPermaLink="false">#88- Encendido de Velas (68) (2).mp3</guid>
       <pubDate>Fri, 25 Dec 2026 13:04:19 GMT</pubDate>
@@ -111,23 +63,15 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>#87- Encendido de Velas (67) (2)</title>
-      <description>#87- Encendido de Velas (67) (2)</description>
+      <title>#87- Muktzé: por qué se prohibió mover cosas</title>
+      <description>#87- Muktzé: por qué se prohibió mover cosas</description>
       <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2387-%20Encendido%20de%20Velas%20%2867%29%20%282%29.mp3" length="2212045" type="audio/mpeg"/>
       <guid isPermaLink="false">#87- Encendido de Velas (67) (2).mp3</guid>
       <pubDate>Fri, 25 Dec 2026 12:04:19 GMT</pubDate>
       <itunes:duration>00:02:18</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>#87- Encendido de Velas (67)</title>
-      <description>#87- Encendido de Velas (67)</description>
-      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tawil/%2387-%20Encendido%20de%20Velas%20%2867%29.mp3" length="2411725" type="audio/mpeg"/>
-      <guid isPermaLink="false">#87- Encendido de Velas (67).mp3</guid>
-      <pubDate>Fri, 25 Dec 2026 11:04:19 -0000</pubDate>
-      <itunes:duration>00:02:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
+    
     <item>
       <title>#86- HaMavdil, la berajá principal de Havdalá</title>
       <description>#86- HaMavdil, la berajá principal de Havdalá</description>
